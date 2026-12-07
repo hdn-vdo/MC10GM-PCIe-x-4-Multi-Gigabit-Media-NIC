@@ -19,8 +19,11 @@
 2.1 Linux系统驱动安装
 驱动安装方法请按照如下流程：
 将安装包HDN-VDO_MC10GM_T1_Ubuntu_Driver_v2.0.2拷贝到Linux电脑的Home目录，然后打开Terminal，执行如下指令：
+
 chmod +x hdn_xgbe_driver.sh
+
 sudo ./hdn_xgbe_driver.sh
+
 安装完成后，后续每次启动都会自动识别HDN-VDO MC10GM T1 Ethernet网卡。如下图所示：
  <img width="1039" height="682" alt="image" src="https://github.com/user-attachments/assets/4f66121e-ec8b-4ddb-875b-50a01561f2d1" />
 
